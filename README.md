@@ -1,0 +1,1 @@
+This is a very simple color comparison program that takes two sets of RGB values and determines whether all three values of a given color are within 50 of the corresponding values of the other color.
